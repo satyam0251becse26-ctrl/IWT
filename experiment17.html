@@ -1,0 +1,85 @@
+<!-- Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animation Effects</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            animation: move 2s infinite alternate;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            margin: 30px auto;
+            border: 1px solid gray;
+            transition: transform 0.5s;
+        }
+
+        /* Transform and Transition */
+        .card:hover {
+            transform: scale(1.1);
+        }
+
+        img {
+            width: 150px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: rotate(10deg);
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            transition: background-color 0.5s;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+        /* Keyframe Animation */
+        @keyframes move {
+            from {
+                transform: translateX(-20px);
+            }
+
+            to {
+                transform: translateX(20px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>CSS Animation Effects</h1>
+
+<div class="card">
+
+    <img src="watch.jpg" alt="Product Image">
+
+    <h2>Smart Watch</h2>
+    <p>Modern and stylish smart watch.</p>
+
+    <button>Buy Now</button>
+
+</div>
+
+</body>
+</html>
