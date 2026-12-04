@@ -1,0 +1,84 @@
+<!-- Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity and inheritance. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+        }
+
+        /* ID Selector */
+        #student-name {
+            color: blue;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            border: 2px solid green;
+            padding: 8px;
+        }
+
+        /* Combined Selector */
+        .profile h2 {
+            color: darkred;
+        }
+
+        /* Specificity Example */
+        p {
+            color: black;
+        }
+
+        .highlight {
+            color: green;
+        }
+
+        #special {
+            color: purple;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="profile">
+
+    <h1 id="student-name">Student Profile</h1>
+
+    <h2>Personal Details</h2>
+
+    <p>Name: Satyam Arya</p>
+    <p>Course: B.Tech CSE</p>
+    <p>College: Chitkara University</p>
+
+    <h2>Contact Details</h2>
+
+    <p>Email:</p>
+
+    <input type="email"
+    value="student@example.com" readonly>
+
+    <h2>CSS Specificity</h2>
+
+    <p>This is a normal paragraph.</p>
+
+    <p class="highlight" id="special">
+        This paragraph demonstrates specificity.
+    </p>
+
+</div>
+
+</body>
+</html>
