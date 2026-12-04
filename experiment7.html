@@ -1,0 +1,166 @@
+<!-- Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes. -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h1 align="center">COLLEGE ADMISSION PORTAL</h1>
+    <h2 align="center">Student Registration Form</h2>
+
+    <hr>
+
+    <form>
+
+        <fieldset>
+            <legend><b>Personal Details</b></legend>
+
+            Full Name:
+            <input type="text" name="name"
+            placeholder="Enter full name"
+            required minlength="3" maxlength="30"
+            pattern="[A-Za-z ]+">
+
+            <br><br>
+
+            Email Address:
+            <input type="email" name="email"
+            placeholder="Enter email address" required>
+
+            <br><br>
+
+            Password:
+            <input type="password" name="password"
+            placeholder="Enter password"
+            required minlength="8" maxlength="15">
+
+            <br><br>
+
+            Mobile Number:
+            <input type="tel" name="mobile"
+            placeholder="Enter 10 digit number"
+            pattern="[0-9]{10}" required>
+
+            <br><br>
+
+            Date of Birth:
+            <input type="date" name="dob"
+            min="2000-01-01" max="2010-12-31" required>
+
+            <br><br>
+
+            Gender:
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Academic Details</b></legend>
+
+            Previous Qualification:
+
+            <select name="qualification" required>
+                <option value="">Select Qualification</option>
+                <option>12th Standard</option>
+                <option>Diploma</option>
+                <option>Graduation</option>
+            </select>
+
+            <br><br>
+
+            Percentage:
+            <input type="number" name="percentage"
+            placeholder="Enter percentage"
+            min="0" max="100" required>
+
+            <br><br>
+
+            Select Course:
+
+            <select name="course" required>
+                <option value="">Select Course</option>
+                <option>B.Tech CSE</option>
+                <option>B.Tech AI & ML</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>MCA</option>
+            </select>
+
+            <br><br>
+
+            Interested Subjects:
+            <br><br>
+
+            <input type="checkbox" name="subject" value="Programming">
+            Programming
+
+            <input type="checkbox" name="subject" value="Mathematics">
+            Mathematics
+
+            <input type="checkbox" name="subject" value="Web Development">
+            Web Development
+
+            <input type="checkbox" name="subject" value="AI">
+            Artificial Intelligence
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Address Details</b></legend>
+
+            State:
+            <input type="text" name="state"
+            placeholder="Enter state" required>
+
+            <br><br>
+
+            City:
+            <input type="text" name="city"
+            placeholder="Enter city" required>
+
+            <br><br>
+
+            Full Address:
+            <br><br>
+
+            <textarea name="address" rows="4" cols="40"
+            placeholder="Enter your complete address"
+            required minlength="10" maxlength="100"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Declaration</b></legend>
+
+            <input type="checkbox" required>
+            I confirm that all the information provided is correct.
+
+        </fieldset>
+
+        <br>
+
+        <center>
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Reset Form</button>
+        </center>
+
+    </form>
+
+    <hr>
+
+    <p align="center">
+        © 2026 College Admission Portal
+    </p>
+
+</body>
+</html>
