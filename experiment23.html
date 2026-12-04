@@ -1,36 +1,97 @@
 <!-- Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Carnival 2026</title>
 
-# Maintenance tasks performed on the deployed website
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
 
-# 1. Update content (index.html)
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
 
-# Old:
-# Code Carnival 2025 - open till 10 March 2025
+        nav {
+            background-color: #444;
+            text-align: center;
+            padding: 12px;
+        }
 
-# New:
-# Code Carnival 2026 - registrations are now open
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
 
-# 2. Correct broken links
+        main {
+            padding: 25px;
+            text-align: center;
+        }
 
-# events.htm -> events.html
-# contct.html -> contact.html
-# images/logo.png -> logo.png
+        .box {
+            background-color: white;
+            padding: 20px;
+            margin: 15px auto;
+            max-width: 600px;
+            border-radius: 8px;
+        }
 
-# 3. Run link checker
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
 
-python linkcheck.py site
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
 
-# 4. Validate HTML and CSS
-# Check accessibility:
-# Alt text, labels, headings and contrast
+<body>
 
-# Test responsive behaviour:
-# 1366px, 768px and 375px
+    <header>
+        <h1>Code Carnival 2026</h1>
+        <p>Chitkara University</p>
+    </header>
 
-# 5. Publish changes
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="contact.html">Contact</a>
+    </nav>
 
-git add .
+    <main>
+        <div class="box">
+            <h2>Welcome to Code Carnival 2026</h2>
+            <p>Registrations are now open.</p>
+            <p>Join us and showcase your coding skills.</p>
+        </div>
 
-git commit -m "Maintenance: update content and fix broken links"
+        <div class="box">
+            <h2>Our Events</h2>
+            <p>Coding Competition</p>
+            <p>Robotics Exhibition</p>
+            <p>Cultural Night</p>
+        </div>
+    </main>
 
-git push origin main
+    <footer>
+        <p>&copy; 2026 Code Carnival</p>
+    </footer>
+
+</body>
+</html>
