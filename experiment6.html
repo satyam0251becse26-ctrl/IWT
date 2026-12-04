@@ -1,0 +1,136 @@
+<!-- A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Registration Portal</title>
+</head>
+
+<body>
+
+    <h1 align="center">COLLEGE ADMISSION PORTAL</h1>
+    <h2 align="center">Student Registration Form</h2>
+
+    <hr>
+
+    <form>
+
+        <fieldset>
+            <legend><b>Personal Details</b></legend>
+
+            Full Name:
+            <input type="text" placeholder="Enter full name" required>
+            <br><br>
+
+            Email Address:
+            <input type="email" placeholder="Enter email" required>
+            <br><br>
+
+            Password:
+            <input type="password" placeholder="Create password">
+            <br><br>
+
+            Mobile Number:
+            <input type="tel" placeholder="Enter mobile number">
+            <br><br>
+
+            Date of Birth:
+            <input type="date">
+            <br><br>
+
+            Gender:
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Academic Details</b></legend>
+
+            Previous Qualification:
+            <select>
+                <option>Select Qualification</option>
+                <option>12th Standard</option>
+                <option>Diploma</option>
+                <option>Graduation</option>
+            </select>
+
+            <br><br>
+
+            Percentage:
+            <input type="number" placeholder="Enter percentage">
+            <br><br>
+
+            Select Course:
+            <select>
+                <option>Select Course</option>
+                <option>B.Tech CSE</option>
+                <option>B.Tech AI & ML</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>MCA</option>
+            </select>
+
+            <br><br>
+
+            Interested Subjects:
+            <br>
+
+            <input type="checkbox"> Programming
+            <input type="checkbox"> Mathematics
+            <input type="checkbox"> Web Development
+            <input type="checkbox"> Artificial Intelligence
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Address Details</b></legend>
+
+            State:
+            <input type="text" placeholder="Enter state">
+            <br><br>
+
+            City:
+            <input type="text" placeholder="Enter city">
+            <br><br>
+
+            Full Address:
+            <br>
+
+            <textarea rows="4" cols="45"
+            placeholder="Enter your complete address"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Declaration</b></legend>
+
+            <input type="checkbox" required>
+            I confirm that all the information provided is correct.
+
+        </fieldset>
+
+        <br>
+
+        <center>
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Clear Form</button>
+        </center>
+
+    </form>
+
+    <hr>
+
+    <p align="center">
+        © 2026 College Admission Portal
+    </p>
+
+</body>
+</html>
