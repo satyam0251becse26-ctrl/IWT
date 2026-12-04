@@ -1,0 +1,120 @@
+<!-- Create a responsive webpage using viewport units, relative units, breakpoints, and media queries for mobile phones, tablets, and desktops. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive News Portal</title>
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            padding: 2vh;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 1rem;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2%;
+            padding: 2%;
+        }
+
+        .news {
+            background-color: white;
+            width: 48%;
+            padding: 1rem;
+            box-sizing: border-box;
+            margin-bottom: 2%;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        /* Tablet View */
+        @media (max-width: 768px) {
+            .news {
+                width: 100%;
+            }
+        }
+
+        /* Mobile View */
+        @media (max-width: 480px) {
+            header {
+                font-size: 4vw;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            .news {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Daily News Portal</h1>
+    <p>Latest News and Updates</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#sports">Sports</a>
+    <a href="#technology">Technology</a>
+    <a href="#education">Education</a>
+</nav>
+
+<main class="container">
+
+    <article class="news" id="home">
+        <h2>Latest News</h2>
+        <p>Get the latest national and international news updates.</p>
+    </article>
+
+    <article class="news" id="sports">
+        <h2>Sports News</h2>
+        <p>Read the latest updates about sports and tournaments.</p>
+    </article>
+
+    <article class="news" id="technology">
+        <h2>Technology News</h2>
+        <p>Explore new technologies and digital developments.</p>
+    </article>
+
+    <article class="news" id="education">
+        <h2>Education News</h2>
+        <p>Stay updated with education and examination news.</p>
+    </article>
+
+</main>
+
+</body>
+</html>
