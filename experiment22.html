@@ -1,45 +1,28 @@
 <!-- Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Carnival 2026</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
 
-# 1. Create project folder
+    <header class="hero">
+        <h1>Code Carnival 2026</h1>
+        <p>Chitkara University</p>
+    </header>
 
-codecarnival/
-    index.html
-    css/styles.min.css
-    img/
+    <main class="gallery">
+        <h2>Event Gallery</h2>
 
-# 2. Create a repository on GitHub
-# Repository name: codecarnival-2026
-# Select Public and Create Repository
+        <div class="grid">
+            <img src="img/g1-400.webp" alt="Coding Contest">
+            <img src="img/g2-400.webp" alt="Robotics Demo">
+            <img src="img/g3-400.webp" alt="Cultural Night">
+        </div>
+    </main>
 
-# 3. Open Git Bash or VS Code Terminal
-
-cd codecarnival
-
-git init
-
-git add .
-
-git commit -m "Initial commit: Code Carnival 2026 website"
-
-git branch -M main
-
-git remote add origin https://github.com/<your-github-username>/codecarnival-2026.git
-
-git push -u origin main
-
-# 4. Enable GitHub Pages
-# Repository -> Settings -> Pages
-# Build and Deployment
-# Source: Deploy from a branch
-# Branch: main
-# Folder: /root
-# Click Save
-
-# 5. Website URL
-
-https://<your-github-username>.github.io/codecarnival-2026/
-
-# 6. Verify the website
-# Open the URL
-# Test all links
-# Check mobile and desktop views
+</body>
+</html>
