@@ -1,58 +1,199 @@
-<!-- A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance. -->
+<!-- To develop a responsive college event webpage containing multiple images, CSS files and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize images, CSS and media resources to improve loading performance. -->
+Code (index.html):
 
 
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
+    <title>College Event Website</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Code Carnival 2026 - Chitkara University</title>
-
-    <link rel="preload" as="image"
-    href="img/hero-1200.webp" type="image/webp">
-
-    <link rel="stylesheet" href="css/styles.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header class="hero">
-
-    <picture>
-        <source type="image/webp"
-        srcset="img/hero-600.webp 600w, img/hero-1200.webp 1200w"
-        sizes="100vw">
-
-        <img src="img/hero-1200.jpg"
-        alt="Code Carnival 2026 stage"
-        width="1200" height="600">
-    </picture>
-
-    <h1>Code Carnival 2026</h1>
-
+<header>
+    <h1>College Event 2026</h1>
+    <p>Welcome to Our Annual College Fest</p>
 </header>
 
-<main class="gallery">
+<nav>
+    <a href="#home">Home</a>
+    <a href="#events">Events</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
 
-    <h2>Event Gallery</h2>
+<section id="home">
+    <h2>About Our Fest</h2>
+    <p>Join us for an exciting celebration of
+       creativity, technology and culture.</p>
+</section>
 
-    <div class="grid">
+<section id="events">
+    <h2>Our Events</h2>
+    <div class="container">
+        <div class="card">
+            <h3>Technical Events</h3>
+            <p>Coding competitions and workshops.</p>
+        </div>
 
-        <img src="img/g1-400.webp"
-        alt="Coding contest"
-        width="400" height="267" loading="lazy">
+        <div class="card">
+            <h3>Cultural Events</h3>
+            <p>Dance, music and fashion shows.</p>
+        </div>
 
-        <img src="img/g2-400.webp"
-        alt="Robotics demo"
-        width="400" height="267" loading="lazy">
-
-        <img src="img/g3-400.webp"
-        alt="Cultural night"
-        width="400" height="267" loading="lazy">
-
+        <div class="card">
+            <h3>Sports Events</h3>
+            <p>Indoor and outdoor competitions.</p>
+        </div>
     </div>
+</section>
 
-</main>
+<section id="gallery">
+    <h2>Event Gallery</h2>
+    <div class="gallery">
+        <img src="https://picsum.photos/400/250?1" alt="College event">
+        <img src="https://picsum.photos/400/250?2" alt="College celebration">
+        <img src="https://picsum.photos/400/250?3" alt="College activities">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: events@college.com</p>
+</section>
+
+<footer>
+    <p>© 2026 College Event Website</p>
+</footer>
 
 </body>
 </html>
+
+
+<section id="home">
+    <h2>About Our Fest</h2>
+    <p>Join us for an exciting celebration of
+       creativity, technology and culture.</p>
+</section>
+
+<section id="events">
+    <h2>Our Events</h2>
+    <div class="container">
+        <div class="card">
+            <h3>Technical Events</h3>
+            <p>Coding competitions and workshops.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cultural Events</h3>
+            <p>Dance, music and fashion shows.</p>
+        </div>
+
+        <div class="card">
+            <h3>Sports Events</h3>
+            <p>Indoor and outdoor competitions.</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Event Gallery</h2>
+    <div class="gallery">
+        <img src="https://picsum.photos/400/250?1" alt="College event">
+        <img src="https://picsum.photos/400/250?2" alt="College celebration">
+        <img src="https://picsum.photos/400/250?3" alt="College activities">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: events@college.com</p>
+</section>
+
+<footer>
+    <p>© 2026 College Event Website</p>
+</footer>
+
+</body>
+</html>
+
+
+
+Code (style.css):
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: #253b80;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+.container, .gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #eee;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1 1 200px;
+}
+
+.gallery img {
+    width: 30%;
+    max-width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    .gallery img {
+        width: 100%;
+    }
+}
