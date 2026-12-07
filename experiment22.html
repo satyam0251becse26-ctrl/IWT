@@ -1,28 +1,129 @@
-<!-- Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files. -->
+<!-- To deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files, and publish the website. -->
+
+Code (index.html):
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
+    <title>My College Website</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Code Carnival 2026</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header class="hero">
-        <h1>Code Carnival 2026</h1>
-        <p>Chitkara University</p>
-    </header>
+<header>
+    <h1>My College</h1>
+    <p>Learn Today, Lead Tomorrow</p>
+</header>
 
-    <main class="gallery">
-        <h2>Event Gallery</h2>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+</nav>
 
-        <div class="grid">
-            <img src="img/g1-400.webp" alt="Coding Contest">
-            <img src="img/g2-400.webp" alt="Robotics Demo">
-            <img src="img/g3-400.webp" alt="Cultural Night">
-        </div>
-    </main>
+<section id="home">
+    <h2>Welcome to My College</h2>
+    <p>Providing quality education and opportunities
+       for students.</p>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Our college provides modern education,
+       practical learning and career opportunities.</p>
+</section>
+
+<section id="courses">
+    <h2>Our Courses</h2>
+    <div class="cards">
+        <div class="card">B.Tech CSE</div>
+        <div class="card">BCA</div>
+        <div class="card">MBA</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@mycollege.com</p>
+</section>
+
+<footer>
+    <p>© 2026 My College Website</p>
+</footer>
 
 </body>
 </html>
+
+
+Code (style.css):
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+header {
+    background: #174a7e;
+    color: white;
+    padding: 35px;
+    text-align: center;
+}
+
+nav {
+    background: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+section {
+    padding: 35px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #aaa;
+}
+
+footer {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+@media(max-width:600px) {
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
