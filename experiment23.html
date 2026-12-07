@@ -1,97 +1,158 @@
-<!-- Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes. -->
+<!-- To perform maintenance of a deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes. -->
+
+Code (index.html):
+
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
+    <title>Website Maintenance</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Code Carnival 2026</title>
-
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-        }
-
-        header {
-            background-color: #222;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
-
-        nav {
-            background-color: #444;
-            text-align: center;
-            padding: 12px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-        }
-
-        main {
-            padding: 25px;
-            text-align: center;
-        }
-
-        .box {
-            background-color: white;
-            padding: 20px;
-            margin: 15px auto;
-            max-width: 600px;
-            border-radius: 8px;
-        }
-
-        footer {
-            background-color: #222;
-            color: white;
-            text-align: center;
-            padding: 15px;
-        }
-
-        @media (max-width: 600px) {
-            nav a {
-                display: block;
-                margin: 10px;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>Code Carnival 2026</h1>
-        <p>Chitkara University</p>
-    </header>
+<header>
+    <h1>College Information Portal</h1>
+    <p>Updated College Website</p>
+</header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="events.html">Events</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
 
-    <main>
-        <div class="box">
-            <h2>Welcome to Code Carnival 2026</h2>
-            <p>Registrations are now open.</p>
-            <p>Join us and showcase your coding skills.</p>
-        </div>
+<main>
+    <section id="home">
+        <h2>Welcome</h2>
+        <p>Welcome to our updated college information portal.</p>
+        <img src="https://picsum.photos/600/250"
+             alt="College campus image">
+    </section>
 
-        <div class="box">
-            <h2>Our Events</h2>
-            <p>Coding Competition</p>
-            <p>Robotics Exhibition</p>
-            <p>Cultural Night</p>
-        </div>
-    </main>
+    <section id="about">
+        <h2>About College</h2>
+        <p>Our college provides quality education
+           and practical learning.</p>
+    </section>
 
-    <footer>
-        <p>&copy; 2026 Code Carnival</p>
-    </footer>
+    <section id="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Library Facilities</li>
+            <li>Computer Labs</li>
+            <li>Sports Activities</li>
+            <li>Placement Support</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 College Portal</p>
+    <a href="#home">Back to Top</a>
+</footer>
 
 </body>
 </html>
+
+
+Code (style.css):
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f5f5f5;
+}
+
+header {
+    background: #174a7e;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+}
+
+input, button {
+    padding: 10px;
+}
+
+button {
+    background: #174a7e;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+a:focus, button:focus, input:focus {
+    outline: 2px solid orange;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width:600px) {
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    section {
+        margin: 10px;
+    }
+}
